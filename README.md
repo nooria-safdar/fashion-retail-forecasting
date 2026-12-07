@@ -4,6 +4,7 @@ End-to-end project on a **synthetic** Pakistani fashion-retail business: demand 
 purchase-budget optimization, customer and campaign analytics, and a Streamlit dashboard.
 
 [Live Demo](https://fashion-retail-forecasting-web.vercel.app)
+![Project Workflow](assets/workflow.png)
 
 ## Overview
 The project forecasts product demand for the next 4 and 8 weeks and recommends how to spend a
