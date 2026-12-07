@@ -18,6 +18,20 @@ EDA, forecasting, optimization, and customer/campaign analytics. The dashboard s
 - Customer segmentation: K-Means on recency, frequency and spend
 - Campaign analysis: discounts of 10% and above lose money on average
 - Budget Advisor: compares the AI plan with "expensive first" and "cheap first" plans
+## Dashboard Screenshots
+
+### Home
+![Home 1](assets/homee-1.png)
+![Home 2](assets/homee-2.png)
+
+### Demand Forecast
+![Demand Forecast](assets/demand-forecast.png)
+
+### Inventory
+![Inventory](assets/inventory.png)
+
+### Campaigns
+![Campaigns](assets/compaign.png)
 
 ## How It Works
 1. Synthetic data for sales, customers, products, marketing, inventory and competitors.
